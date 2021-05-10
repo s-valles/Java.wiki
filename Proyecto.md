@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1Ndpv_-_dNGrTYb1ZWPvmhrXexCouqDwl/view?usp=sharing)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d7e46ba7-bcb8-4fcf-a214-f1cb6548cd80/Clases.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210510%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210510T025548Z&X-Amz-Expires=86400&X-Amz-Signature=0d8f0b4e8e6c9ab6d968fbeaf194441c8ef2efa11dbc6ba12b29f01670e612f7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D"Clases.jpg")
