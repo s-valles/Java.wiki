@@ -25,4 +25,4 @@ Abrir el programa mediante la consola para verificar que este funciona correctam
 
 
 
-Obtenidos desde el video del usuario Abdul Rashid en YouTube (https://www.youtube.com/watch?v=wPGSas_f0ts)
+Esto lo pude aprender con el video del usuario Abdul Rashid en YouTube (https://www.youtube.com/watch?v=wPGSas_f0ts)
